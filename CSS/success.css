@@ -1,0 +1,61 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#eef1f8;
+
+    font-family:'Segoe UI',sans-serif;
+}
+
+.success-card{
+    width:450px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+    10px 10px 25px rgba(0,0,0,.08),
+    -10px -10px 25px rgba(255,255,255,.9);
+}
+
+.success-card h2{
+    margin-bottom:10px;
+}
+
+.success-card p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+button{
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:15px;
+
+    background:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:
+    5px 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+button:hover{
+    background:#e9f1ff;
+    transform:translateY(-2px);
+}
